@@ -16,6 +16,7 @@ It is the FIRST Time you can use a Linux-based Tablet as your daily driver.
 
 It is the JingPad A1!
 
+## More info:
 [JingPad A1](https://en.jingos.com/jingpad-a1/) - It is the World’s FIRST Consumer-level Linux Tablet.
 
 [INDIEGOGO Crowdfunding](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
