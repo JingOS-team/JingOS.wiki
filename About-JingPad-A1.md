@@ -19,8 +19,8 @@ It is the JingPad A1!
 ## More info:
 [JingPad A1](https://en.jingos.com/jingpad-a1/) - The World’s FIRST Consumer-Level Linux Tablet.
 
-[INDIEGOGO Crowdfunding](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
+[INDIEGOGO Crowdfunding Campaign](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
 
-[JingPad video introduction](https://www.youtube.com/watch?v=rZugAfhWkPA)
+[JingPad Video Introduction](https://www.youtube.com/watch?v=rZugAfhWkPA)
 
 ![JingPad](https://en-cdn.jingos.com/wp-content/uploads/brizy/4197/assets/images/iW=1450&iH=1704&oX=0&oY=8&cW=1450&cH=1688/Lark20210415-114239.jpeg)
