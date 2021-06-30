@@ -1,23 +1,23 @@
 JingPad A1
 
-It is the World’s FIRST Consumer-level ARM-based Linux Tablet.
+It is the world’s FIRST consumer-level ARM-based Linux tablet.
 
-It is the World’s FIRST Linux Tablet with a 11″ 2K+ Display.
+It is the world’s FIRST Linux tablet with a 11″ 2K+ display.
 
-It is the World’s FIRST Linux Tablet with 5G/4G support.
+<!--It is the World’s FIRST Linux Tablet with 5G/4G support.-->
 
-It is the World’s FIRST Linux Tablet that comes with a detachable Trackpad-Keyboard.
+It is the world’s FIRST Linux tablet that comes with a detachable trackpad-keyboard.
 
-It is the World’s FIRST Linux Tablet that comes with a 4096 LP Stylus.
+It is the world’s FIRST Linux tablet that comes with a stylus that detects 4096 pressure levels.
 
-It is the FIRST Tablet powered by JingOS – the FIRST Linux Tablet OS.
+It is the FIRST tablet powered by JingOS – the FIRST Linux tablet OS.
 
-It is the FIRST Time you can use a Linux-based Tablet as your daily driver.
+It is the FIRST time you can use a Linux-based Tablet as your daily driver.
 
 It is the JingPad A1!
 
 ## More info:
-[JingPad A1](https://en.jingos.com/jingpad-a1/) - It is the World’s FIRST Consumer-level Linux Tablet.
+[JingPad A1](https://en.jingos.com/jingpad-a1/) - The World’s FIRST Consumer-Level Linux Tablet.
 
 [INDIEGOGO Crowdfunding](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
 
