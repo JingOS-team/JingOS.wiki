@@ -5,20 +5,18 @@ JingOS is a 'convergent' Linux-based open-source mobile OS for tablets and mobil
 It can run Linux apps and Android apps.
 It is created to allow natural control by touch, pencil, keyboard, and trackpad.
 
-[Download JingOS v0.9](https://jingos.feishu.cn/docs/doccnFhsqYIUT2ozejeOlfvMfsf)
-
 Here are some other links:
 
 [JingPad A1](https://en.jingos.com/jingpad-a1/) - The World’s First Consumer-Level Linux Tablet.
+[Buy JingPad A1](http://shop/jingos.com)
 
-[Indiegogo Crowdfunding Campaign](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
-
-[JingPad Video Introduction](https://www.youtube.com/watch?v=rZugAfhWkPA)\
-[JingOS Video Introduction](https://www.youtube.com/watch?v=3E0ADUIiFzA)
-
-[Join our Mailing List](http://hk.mikecrm.com/pg5E05S)\
-[Join our Discord Channel](https://discord.gg/xEwDGW7RnJ)\
-[Join our Telegram Channel](https://t.me/JingOS_Linux)
+## Newsletter and Community 
+[Mailing List](http://hk.mikecrm.com/pg5E05S)\
+[Discord Channel](https://discord.gg/xEwDGW7RnJ)\
+[Telegram Channel](https://t.me/JingOS_Linux)
+[Twitter](http://www.twitter.com/jingos_official)
+[YouTube](https://www.youtube.com/c/JingOS-team/videos)
+[Facebook Page](https://www.facebook.com/JingOSfb)
 
 
 ![](https://en-cdn.jingos.com/wp-content/uploads/brizy/143/assets/images/iW=667&iH=438&oX=0&oY=2&cW=667&cH=435/Lark20201228-151833.png)
@@ -186,7 +184,9 @@ Can I install JingOS on a ARM-based device?
   file (de)compression was added. The Notification Center and Control Panel were upgraded with the Gaussian blur effect. 
   With v0.9 the password can be complex, i.e. can contain characters, digits and symbols. The mouse click accuracy was improved and several shortcuts were created.
 
-* JingOS v1.0: will be released shortly after Aug 30, 2021. For the first time JingOS will support an ARM-based device, the JingPad A1.
+* JingOS v1.0 ARM: We released this version on September 28th, 2021. 
+* JingOS V1.1 ARM: Released on Nov. 6, 2021
+* JingOS V1.1.1 ARM: Released on Nov.31, 2021
 <!--
 #### We will release updates every month after June.
 
