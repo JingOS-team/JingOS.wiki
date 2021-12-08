@@ -1,4 +1,4 @@
-JingPad A1
+# JingPad A1
 
 It is the world’s FIRST consumer-level ARM-based Linux tablet.
 
@@ -16,7 +16,7 @@ It is the FIRST time you can use a Linux-based Tablet as your daily driver.
 
 It is the JingPad A1!
 
-## More info:
+More info:
 [JingPad A1](https://en.jingos.com/jingpad-a1/) - The World’s FIRST Consumer-Level Linux Tablet.
 
 [INDIEGOGO Crowdfunding Campaign](https://www.indiegogo.com/projects/jingpad-world-s-first-linux-based-tablet/coming_soon/x/26085983)
