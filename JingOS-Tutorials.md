@@ -14,10 +14,15 @@ The Packages of Android App Support (JAAS) has been integrated into the OS. Howe
 3. Purge Android App Support 
 `sudo apt purge android-compatible-env`
 
-# How to factory reset your device
-## Force your device to shut down
+# How to factory reset your device 
+## Force your device to shut down 
 Hold the power button for at least 15 seconds. During this process, your device may reboot once before completely shut down.
 ## Factory Reset
+### If you can boot into the system
+1. Go to "Settings"
+2. Go to "System & Update"
+3. Select "Factory Settings"
+### If you cannot get into the system 
 1. Click the "Power" button then the "Volume Down" button
 2. Release both of the buttons as soon as the JingPad logo appears
 3. Use the "Volume -" button to select factory reset
