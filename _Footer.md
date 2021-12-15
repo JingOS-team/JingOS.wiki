@@ -1,6 +1,9 @@
 # Join our Communities 
 
-
+### Matrix Room
+https://matrix.to/#/#jingos:matrix.org
+### Mastodon social
+https://mastodon.social/@jingos_official
 ### YouTube
 https://www.youtube.com/c/JingOS-team/videos
 ### Telegram
