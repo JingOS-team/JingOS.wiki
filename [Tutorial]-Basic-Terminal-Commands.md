@@ -3,7 +3,7 @@
 Yes, the terminal may look like something only a hacker use. However, it is the quintessential element for any GNU/Linux operating system. Here is a short introduction for newcomers to JingOS and GNU/Linux. Happy tinkering!
 
 ### The Structure of Commands
-To start with, there is some nitty-gritty you need to know. **A shell** is like the nobs on a machine that allows you to interact with the computer. For most GNU/Linux based OSs, **Bash **is the default shell.
+To start with, there is some nitty-gritty you need to know. **A shell** is like the nobs on a machine that allows you to interact with the computer. For most GNU/Linux based OSs, **Bash** is the default shell.
 This is a typical command of the Bash shell. 
 `user_name@DEVICE_NAME:~$ <COMMANDS>`
 
