@@ -54,7 +54,9 @@ Now you have some ideas of how the terminal works. Be careful not to tinker with
 If you still have problems, please join our community [Telegram](t.me/jingos_linux)
 
 Read More:
+
 [Ubuntu Guide for Linux](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
+
 [To learn Terminal with Terminal Quest](https://github.com/KanoComputing/terminal-quest)
 
 
