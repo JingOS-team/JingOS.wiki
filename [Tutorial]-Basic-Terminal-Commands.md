@@ -21,20 +21,29 @@ A directory is shown as a "folder". Please note, the label of a directory is **c
 If you are in the 'Home' directory now, and the directory tree is like the following:
 
 `./Home`
+
 `./Home/Desktop`
+
 `./Home/A_Sub_Dir_in_Desktop`
+
 `./Home/Download`
+
 `./Home/User`
+
 
 #### If you want to print the current directory, you can input `pwd`. Now, let's see what will be shown by your Terminal
 Input: `user_name@DEVICE_NAME:/Home$ pwd`
-Result: `./Home`
+
+_Result: `./Home`_
 #### If you want to list the items in the directory, use `ls`
 Input: `user_name@DEVICE_NAME:/Home$ ls`
-Result: `Desktop Download User`
+
+_Result: `Desktop Download User`_
+
 #### If you want to change the directory to Desktop, use `cd`
 Input: `user_name@DEVICE_NAME:/Home$ cd Desktop`
-Result: `user_name@DEVICE_NAME:/Home/Desktop$`
+
+_Result: `user_name@DEVICE_NAME:/Home/Desktop$`_
 To change back to the parent directory, use `cd ..` (There's a white place between cd and ..)
 #### If you want to create a subdirectory (a folder), say "Music", under the Desktop directory, change the working directory to Desktop, then use `mkdir` 
 Input: `user_name@DEVICE_NAME:/Home/Desktop$ mkdir Music`
