@@ -19,11 +19,12 @@ A directory is shown as a "folder". Please note, the label of a directory is **c
 * `cd` is to change the directory. 
 * `mkdir` is to create (make) a directory
 If you are in the 'Home' directory now, and the directory tree is like the following:
-- Home
--- Desktop
---- A_Sub_Dir_in_Desktop
--- Download
--- User
+
+./Home
+./Home/Desktop
+./Home/A_Sub_Dir_in_Desktop
+./Home/Download
+./Home/User
 
 #### If you want to print the current directory, you can input `pwd`. Now, let's see what will be shown by your Terminal
 Input: `user_name@DEVICE_NAME:/Home$ pwd`
